@@ -1,0 +1,26 @@
+import os
+parts = []
+parts.append("Cracked Bean, Split Vanilla: Room Simmer\n")
+parts.append("750ml water, 18g whole coffee beans lightly cracked, ")
+parts.append("1 vanilla pod (3g) split and scraped, 12g muscovado sugar, ")
+parts.append("6g cacao nibs, 2 bruised green cardamom pods, 1g fine salt, ")
+parts.append("4g orange peel, no white pith.\n")
+parts.append("1. Add all but orange peel to a small pan. ")
+parts.append("Heat to 85C, never a rolling boil.\n")
+parts.append("2. Barely simmer 25 minutes, lid ajar. ")
+parts.append("Cracked beans release coffee slowly, so vanilla stays equal, not buried.\n")
+parts.append("3. Add orange peel for the last 5 minutes only; ")
+parts.append("earlier turns it bitter.\n")
+parts.append("4. Top back to 750ml with hot water every 45 minutes; ")
+parts.append("refresh beans and pod after 3 hours.\n")
+parts.append("Scent: espresso softened by vanilla cream, dark sugar and cacao, ")
+parts.append("cardamom lifting the top, clean orange at the edge.\n")
+parts.append("Room scent only; never leave unattended, ")
+parts.append("keep from children and pets, never on skin.")
+
+text = "".join(parts)
+out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+os.makedirs(out, exist_ok=True)
+with open(os.path.join(out, "entry.txt"), "w") as f:
+    f.write(text)
+print(text)
